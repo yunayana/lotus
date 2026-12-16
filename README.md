@@ -27,9 +27,6 @@ Download `index.html` and open it in any browser with WebGL. No server needed.
 - **Motion lives in the vertex shader.** The breathing, the fluttering hairs and the opening animation are computed per point on the GPU.
 - **The flower is always the same.** A seeded random generator gives an identical lotus on every visit.
 
-## Make it yours
-
-
 ## License
 
 [MIT](LICENSE)

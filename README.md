@@ -29,17 +29,6 @@ Download `index.html` and open it in any browser with WebGL. No server needed.
 
 ## Make it yours
 
-Everything is in `index.html`:
-
-| What | Where |
-| --- | --- |
-| A different random flower | `_s = 777` |
-| Petal colours | `COL` |
-| Petal count, size and curl | `PRESET` in `addLotus` |
-| Point density (lower it for weak GPUs) | `n` in the `addLotus` calls in `buildScene` |
-| Flower and leaf positions | `buildScene` |
-
-Code comments are in Ukrainian.
 
 ## License
 
